@@ -1,0 +1,156 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6fb;
+  color: #20243a;
+}
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #101a43, #6554c0);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 40px;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 15px 45px #0003;
+}
+
+.logo {
+  text-align: center;
+  color: #635bdb;
+  font-size: 34px;
+}
+
+.tagline, .subtitle {
+  text-align: center;
+  color: #777;
+  margin: 12px 0 25px;
+}
+
+.auth-card h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+.auth-card input:focus {
+  border-color: #635bdb;
+}
+
+.auth-card form button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  background: #635bdb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.auth-card button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.message {
+  color: #d33;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.switch {
+  text-align: center;
+  margin-top: 25px;
+  color: #666;
+}
+
+.switch span {
+  color: #635bdb;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.dashboard {
+  min-height: 100vh;
+}
+
+.navbar {
+  background: #171d46;
+  color: white;
+  padding: 20px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar button {
+  background: #635bdb;
+  border: none;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.welcome {
+  padding: 55px 6% 30px;
+}
+
+.welcome h1 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.welcome p {
+  color: #777;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  padding: 25px 6%;
+}
+
+.feature-card {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px #0000000d;
+}
+
+.feature-card p {
+  color: #777;
+  margin-top: 15px;
+  line-height: 1.6;
+}
+
+@media (max-width: 500px) {
+  .auth-card {
+    padding: 25px;
+  }
+}
